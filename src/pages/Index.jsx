@@ -1032,6 +1032,13 @@ tag: "写作工具"
     link: "https://muippt.github.io/mu-mbti-job/",
     stars: 5,
     tag: "测评工具"
+  },
+  {
+    name: "✈️ 网页式旅行攻略规划师",
+    desc: "AI 帮你做旅行攻略：行程、美食、住宿一页搞定",
+    link: "https://muippt.github.io/mu-travel-time/",
+    stars: 4,
+    tag: "生活服务"
   }],
 
 };
